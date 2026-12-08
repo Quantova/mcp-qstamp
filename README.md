@@ -68,6 +68,10 @@ npm test
 
 The suite covers the wrap and record paths, the privacy property that neither the arguments nor the result reach the stamp call, a deterministic digest, pass through of handler arguments, the guarantee that a tool still succeeds when anchoring fails with and without an error handler, and rejection of bad construction.
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Apache 2.0 or MIT. See the LICENSE files.
